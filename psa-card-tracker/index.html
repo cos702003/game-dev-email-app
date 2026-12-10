@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personal Card Collection Tracker</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 680px; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.6; color: #1f2328; }
+  h1 { font-size: 1.6rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  .sub { color: #59636e; margin-top: 0; }
+  .note { color: #59636e; font-size: .92rem; }
+  a { color: #0969da; }
+</style>
+</head>
+<body>
+<h1>Personal Card Collection Tracker</h1>
+<p class="sub">A private, single-user hobby tool. It is not a product, it is not offered to the public, and nobody else can sign in to or use it.</p>
+
+<p>The Personal Card Collection Tracker runs on one collector's own home server and keeps track of his personal sports-card collection: what he owns, what he paid, and which cards might be worth sending to PSA for grading.</p>
+
+<h2>How it uses the PSA Public API</h2>
+<ul>
+  <li><strong>Certificate look-ups</strong> for slabbed cards the owner owns or is thinking of buying, to confirm the grade and card details.</li>
+  <li><strong>Population reports</strong> for specific cards, to help the owner decide for himself whether a raw card is worth submitting to PSA.</li>
+  <li><strong>Low volume:</strong> no more than the daily call limit PSA grants this account (currently 25 calls a day), with no bulk downloading or crawling.</li>
+</ul>
+<p>The server also runs a private AI model locally, which helps the owner identify and organise his cards. PSA data is used only as PSA's API terms and any written permission from PSA allow. Until PSA confirms in writing that it may be used this way, PSA data is not passed to that AI model and is not stored beyond what the terms allow.</p>
+
+<h2>What it does not do</h2>
+<ul>
+  <li>It does not sell, share, publish or redistribute PSA data, or show it to anyone but the owner.</li>
+  <li>It is not a grading, authentication, pricing or valuation service for anyone else, and it does not compete with PSA's own services.</li>
+  <li>It does not use PSA data for advertising, and it does not combine PSA data into any public database.</li>
+</ul>
+
+<h2 id="privacy">Privacy</h2>
+<p>All data stays on the owner's own home server. The tool only handles the owner's own collection records and his own look-ups; it does not collect information about other people. The PSA access token is kept in a protected setting on that server and is never shared or written into files, emails or chat. The owner can revoke the tool's access at any time in the PSA developer portal and delete its records from his server.</p>
+
+<h2>Disclaimers</h2>
+<p class="note">This is a personal, non-commercial project. It is not affiliated with, endorsed by or sponsored by PSA (Professional Sports Authenticator) or Collectors Universe, Inc. "PSA" and related names and marks belong to their owners. Information shown by this tool may be incomplete or out of date; PSA's own website is the authoritative source. Nothing produced by this tool is financial or investment advice.</p>
+
+<h2>Contact</h2>
+<p>Questions: codejunkiegaming@gmail.com</p>
+<p class="note">Last updated: December 10, 2026.</p>
+</body>
+</html>
